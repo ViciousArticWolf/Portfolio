@@ -349,6 +349,59 @@ body {
     color: #764ba2;
 }
 
+/* Certifications section */
+.certification-item {
+    margin-bottom: 2rem;
+    padding: 1.5rem;
+    background: #f8f9fa;
+    border-radius: 10px;
+    border-left: 4px solid #667eea;
+}
+
+.certification-title {
+    color: #333;
+    font-size: 1.2rem;
+    margin-bottom: 0.5rem;
+    font-weight: 600;
+}
+
+.certification-meta {
+    color: #666;
+    font-weight: 500;
+}
+
+.issuer {
+    color: #667eea;
+}
+
+/* Accomplishments section */
+.accomplishment-item {
+    margin-bottom: 2rem;
+    padding: 2rem;
+    background: #f8f9fa;
+    border-radius: 10px;
+    border-left: 4px solid #764ba2;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.accomplishment-item:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.accomplishment-title {
+    color: #333;
+    font-size: 1.3rem;
+    margin-bottom: 1rem;
+    font-weight: 600;
+}
+
+.accomplishment-description {
+    color: #666;
+    line-height: 1.6;
+    font-size: 1rem;
+}
+
 /* Contact section */
 .contact-text {
     text-align: center;
@@ -452,7 +505,9 @@ body {
     .experience-item,
     .education-item,
     .skill-category,
-    .project-item {
+    .project-item,
+    .certification-item,
+    .accomplishment-item {
         padding: 1.5rem;
     }
     
